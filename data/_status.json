@@ -1,6 +1,6 @@
 {
-  "started_ist": "2026-11-29T03:10:36+05:30",
-  "finished_ist": "2026-11-29T03:28:59+05:30",
+  "started_ist": "2026-11-30T03:12:57+05:30",
+  "finished_ist": "2026-11-30T03:32:57+05:30",
   "steps": {
     "index_pe_history": {
       "ok": false,
@@ -10,7 +10,7 @@
     "index_archive": {
       "ok": true,
       "rows": 0,
-      "note": "0 new days, 0 days left, 96 holidays/missing"
+      "note": "0 new days, 0 days left, 97 holidays/missing"
     },
     "classification": {
       "ok": true,
