@@ -1,6 +1,6 @@
 period_start,period_end,nature,revenue,net_profit,eps,symbol,source,repaired
 2019-04-01,2019-06-30,standalone,4911808000.0,0.0,9.36,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_46544_127137_01082019044441_WEB.xml,1
-,2019-09-30,standalone,,,,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_49100_159033_31102019071839_WEB.xml,1
+,2019-09-30,standalone,4016639000.0,117981000.0,8.59,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_49100_159033_31102019071839_WEB.xml,1
 2019-10-01,2019-12-31,standalone,4407557000.0,0.0,9.05,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_52595_215450_06022020010212_WEB.xml,1
 2020-01-01,2020-03-31,standalone,3583606000.0,0.0,6.01,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_57090_271278_30062020104812_WEB.xml,1
 2020-04-01,2020-06-30,standalone,1258904000.0,0.0,-4.71,THANGAMAYL,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_58472_298592_29072020033603_WEB.xml,1

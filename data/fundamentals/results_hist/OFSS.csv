@@ -1,5 +1,5 @@
 period_start,period_end,nature,revenue,net_profit,eps,symbol,source,repaired
-,2019-06-30,consolidated,,,,OFSS,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_46901_128714_07082019091504_WEB.xml,1
+,2019-06-30,consolidated,12751010000.0,3773860000.0,44.0,OFSS,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_46901_128714_07082019091504_WEB.xml,1
 2019-07-01,2019-09-30,consolidated,11624810000.0,3588450000.0,41.82,OFSS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_50375_166967_14112019100817_WEB.xml,1
 2019-10-01,2019-12-31,consolidated,11601460000.0,4567590000.0,53.21,OFSS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_52410_214754_05022020112348_WEB.xml,1
 2020-01-01,2020-03-31,consolidated,12635480000.0,2692270000.0,31.36,OFSS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_55135_257811_15052020034522_WEB.xml,1

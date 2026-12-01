@@ -1,6 +1,6 @@
 # Data collection status
 
-Last run: Tue 01 Dec 2026, 03:40 IST
+Last run: Wed 02 Dec 2026, 04:29 IST
 
 | Step | Result | Rows | Note |
 |---|---|---|---|
@@ -8,4 +8,4 @@ Last run: Tue 01 Dec 2026, 03:40 IST
 | index_archive | OK | 169 | 1 new days, 0 days left, 97 holidays/missing |
 | classification | OK | 751 | NSE quote API blocked (https://www.nseindia.com/api/quote-equity?symbol=CIPLA -> HTTP 403 [curl_cffi]); used Yahoo industry for 751 |
 | shareholding | OK | 0 | 0 new filings parsed, 0 errors |
-| results_history | OK | 0 | backfill complete; repair fixed 0/385 quarters; failures no_profit_BANKING:382, no_profit_NONINDAS:3 |
+| results_history | OK | 385 | backfill complete; repair fixed 385/385 quarters |

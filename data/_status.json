@@ -1,6 +1,6 @@
 {
-  "started_ist": "2026-12-01T03:22:08+05:30",
-  "finished_ist": "2026-12-01T03:40:57+05:30",
+  "started_ist": "2026-12-02T04:08:39+05:30",
+  "finished_ist": "2026-12-02T04:29:12+05:30",
   "steps": {
     "index_pe_history": {
       "ok": true,
@@ -24,8 +24,8 @@
     },
     "results_history": {
       "ok": true,
-      "rows": 0,
-      "note": "backfill complete; repair fixed 0/385 quarters; failures no_profit_BANKING:382, no_profit_NONINDAS:3"
+      "rows": 385,
+      "note": "backfill complete; repair fixed 385/385 quarters"
     }
   }
 }

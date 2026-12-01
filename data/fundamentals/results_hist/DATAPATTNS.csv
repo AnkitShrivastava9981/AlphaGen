@@ -1,5 +1,5 @@
 period_start,period_end,nature,revenue,net_profit,eps,symbol,source,repaired
-,2021-12-31,standalone,,,,DATAPATTNS,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_81805_605854_10022022101053_WEB.xml,1
+,2021-12-31,standalone,438400000.0,103900000.0,2.21,DATAPATTNS,https://nsearchives.nseindia.in/corporate/xbrl/NONINDAS_81805_605854_10022022101053_WEB.xml,1
 2022-01-01,2022-03-31,standalone,1705400000.0,0.0,12.77,DATAPATTNS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_85237_659704_24052022071157_WEB.xml,1
 2022-04-01,2022-06-30,standalone,683800000.0,142600000.0,2.75,DATAPATTNS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_623569_4106_03082022110225_WEB.xml,0
 2022-07-01,2022-09-30,standalone,881590000.0,210540000.0,4.058,DATAPATTNS,https://nsearchives.nseindia.in/corporate/xbrl/INDAS_823940_6610_31102022192446_WEB.xml,0

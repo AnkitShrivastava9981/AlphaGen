@@ -1,8 +1,8 @@
 period_start,period_end,nature,revenue,net_profit,eps,symbol,source,repaired
-,2020-09-30,standalone,,,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_63973_357949_10112020065914_WEB.xml,1
-,2020-12-31,standalone,,,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_66570_399700_29012021024210_WEB.xml,1
-,2021-03-31,standalone,,,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_69561_445083_30042021034551_WEB.xml,1
-,2022-03-31,standalone,,,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_83972_651236_05052022044132_WEB.xml,1
+,2020-09-30,standalone,7975404000.0,1029882000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_63973_357949_10112020065914_WEB.xml,1
+,2020-12-31,standalone,8572275000.0,1106951000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_66570_399700_29012021024210_WEB.xml,1
+,2021-03-31,standalone,8183336000.0,1128687000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_69561_445083_30042021034551_WEB.xml,1
+,2022-03-31,standalone,8958266000.0,1195089000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_83972_651236_05052022044132_WEB.xml,1
 2022-07-01,2022-09-30,standalone,10023651000.0,1164213000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_826801_6423_01112022160100_WEB.xml,0
 2023-07-01,2023-09-30,standalone,13589935000.0,1981382000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_97765_963585_20102023054510.xml,0
 2023-10-01,2023-12-31,standalone,14287965000.0,2020008000.0,,EQUITASBNK,https://nsearchives.nseindia.in/corporate/xbrl/BANKING_101512_1035958_25012024040206.xml,0
