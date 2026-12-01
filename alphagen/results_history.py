@@ -28,6 +28,7 @@ FIRST_Q_END = dt.date(2019, 6, 30)
 PROFIT_TAGS = ["ProfitOrLossAttributableToOwnersOfParent", "ProfitLossAttributableToOwnersOfParent",
                "ProfitLossForPeriod", "ProfitOrLossForPeriod", "ProfitLossForThePeriod",
                "NetProfitLossForThePeriod", "ProfitLossAfterTaxAndMinorityInterest",
+               "ProfitLossAfterTaxesMinorityInterestAndShareOfProfitLossOfAssociates",
                "ProfitLossFromOrdinaryActivitiesAfterTax", "NetProfitLossAfterTaxAndExtraordinaryItems"]
 REVENUE_TAGS = ["RevenueFromOperations", "IncomeFromOperations", "TotalIncomeFromOperations",
                 "InterestEarned", "TotalRevenueFromOperations", "Income"]
@@ -55,7 +56,7 @@ def _quarter_start(end):
     return dt.date(y, m, 1)
 
 
-def parse_results_xbrl(content: bytes) -> dict:
+def parse_results_xbrl(content: bytes, hint_end=None) -> dict:
     """Namespace-agnostic extraction of one quarter's headline numbers from a results XBRL."""
     content = content.lstrip(b"\xef\xbb\xbf \r\n\t")
     root = ET.fromstring(content)
@@ -90,9 +91,9 @@ def parse_results_xbrl(content: bytes) -> dict:
         if ctx not in contexts and starts[ctx] and ends[ctx]:
             contexts[ctx] = (starts[ctx], ends[ctx], False)
     # Last resort: undefined "One…D" contexts are the current quarter in NSE's old template.
-    rp_start = next((v for v in starts.values() if v), None)
-    rp_end = next((v for v in ends.values() if v), None)
-    if rp_start and rp_end:
+    # Banks file only the end date; some old non-Ind-AS files file neither (use the listing's date).
+    rp_end = next((v for v in ends.values() if v), None) or (_date(hint_end) if hint_end else None)
+    if rp_end:
         for name in facts:
             for ctx, _ in facts[name]:
                 if ctx not in contexts and ctx.startswith("One") and ctx.endswith("D") and ctx[3:-1] in ("", "Q"):
@@ -105,7 +106,7 @@ def parse_results_xbrl(content: bytes) -> dict:
         return None
 
     q_start = _date(first_text("DateOfStartOfReportingPeriod"))
-    q_end = _date(first_text("DateOfEndOfReportingPeriod"))
+    q_end = _date(first_text("DateOfEndOfReportingPeriod")) or (_date(hint_end) if hint_end else None)
     nature = (first_text("NatureOfReportStandaloneConsolidated") or "").strip().lower()
 
     def pick(tags):
@@ -186,7 +187,7 @@ def backfill_symbol(api, symbol, last_q_end=dt.date(2024, 12, 31), save_sample=F
             ensure(SAMPLES / f"results_{symbol}_{pe}.xml").write_bytes(content)
             save_sample = False
         try:
-            r = parse_results_xbrl(content)
+            r = parse_results_xbrl(content, hint_end=pe)
         except ET.ParseError:
             continue
         r["period_end"] = r["period_end"] or pe
@@ -198,6 +199,19 @@ def backfill_symbol(api, symbol, last_q_end=dt.date(2024, 12, 31), save_sample=F
 
 
 _DIAG = {}
+
+
+def _alternates(url):
+    """Old XBRL files are served from several NSE archive hosts; try each."""
+    name = url.split("/corporate/", 1)[-1] if "/corporate/" in url else None
+    out = [url]
+    if name:
+        for host in ("https://nsearchives.nseindia.com", "https://archives.nseindia.com",
+                     "https://www1.nseindia.com", "https://nsearchives.nseindia.in"):
+            u = f"{host}/corporate/{name}"
+            if u not in out:
+                out.append(u)
+    return out
 
 
 def note(reason, kind, src, content):
@@ -227,13 +241,18 @@ def repair(budget_minutes=60):
         for i in df.index[bad]:
             tried += 1
             src = df.at[i, "source"]
-            content = api.raw(src)
+            content = None
+            for u in _alternates(src):
+                content = api.raw(u, tries=2)
+                if content and content.lstrip()[:1] == b"<":
+                    break
+                content = None
             kind = src.rsplit("/", 1)[-1].split("_")[0]
             if not content:
                 note("download_failed", kind, src, b"")
                 continue
             try:
-                r = parse_results_xbrl(content)
+                r = parse_results_xbrl(content, hint_end=df.at[i, "period_end"])
             except ET.ParseError:
                 note("parse_error", kind, src, content)
                 continue
