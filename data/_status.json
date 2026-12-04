@@ -1,7 +1,57 @@
 {
-  "started_ist": "2026-12-04T04:07:38+05:30",
-  "finished_ist": "2026-12-04T04:21:52+05:30",
+  "started_ist": "2026-12-04T21:04:18+05:30",
+  "finished_ist": "2026-12-04T22:00:06+05:30",
   "steps": {
+    "universe": {
+      "ok": true,
+      "rows": 751,
+      "note": "ok"
+    },
+    "prices": {
+      "ok": true,
+      "rows": 735077,
+      "note": "777/778 tickers; full refresh"
+    },
+    "nse_delivery": {
+      "ok": true,
+      "rows": 3720,
+      "note": "5 new day files"
+    },
+    "nse_fo": {
+      "ok": true,
+      "rows": 1120,
+      "note": "5 new day files"
+    },
+    "nse_participant_oi": {
+      "ok": true,
+      "rows": 25,
+      "note": "5 new day files"
+    },
+    "nse_fii_dii": {
+      "ok": true,
+      "rows": 8,
+      "note": "running history"
+    },
+    "nse_deals": {
+      "ok": true,
+      "rows": 140,
+      "note": "bulk-deals: 7-day API ok; block-deals: 7-day API ok"
+    },
+    "mutual_funds": {
+      "ok": true,
+      "rows": 739,
+      "note": "4138 schemes in master; 739 tracked; full refresh"
+    },
+    "macro": {
+      "ok": true,
+      "rows": 0,
+      "note": "FRED not reachable from GitHub - skipped (Yahoo covers yields, dollar, INR, crude)"
+    },
+    "fundamentals": {
+      "ok": true,
+      "rows": 750,
+      "note": "750/751 stocks"
+    },
     "index_pe_history": {
       "ok": true,
       "rows": 26,
@@ -9,8 +59,8 @@
     },
     "index_archive": {
       "ok": true,
-      "rows": 169,
-      "note": "1 new days, 0 days left, 97 holidays/missing"
+      "rows": 146,
+      "note": "1 new days, 0 days left, 96 holidays/missing"
     },
     "classification": {
       "ok": true,
@@ -21,6 +71,11 @@
       "ok": true,
       "rows": 0,
       "note": "0 new filings parsed, 0 errors"
+    },
+    "sast": {
+      "ok": true,
+      "rows": 111,
+      "note": "/api/corporate-sast-reg29"
     },
     "results_history": {
       "ok": true,
