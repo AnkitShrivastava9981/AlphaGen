@@ -65,10 +65,10 @@ ELLEN,A,income,Pretax Income,2023-03-31,372640000.0
 ELLEN,A,income,Pretax Income,2024-03-31,642180000.0
 ELLEN,A,income,Pretax Income,2025-03-31,1078250000.0
 ELLEN,A,income,Pretax Income,2026-03-31,1352940000.0
-ELLEN,A,income,Total Revenue,2023-03-31,2019060000.0
-ELLEN,A,income,Total Revenue,2024-03-31,2664570000.0
-ELLEN,A,income,Total Revenue,2025-03-31,3078590000.0
-ELLEN,A,income,Total Revenue,2026-03-31,3227110000.0
+ELLEN,A,income,Total Revenue,2023-03-31,2051070000.0
+ELLEN,A,income,Total Revenue,2024-03-31,2694750000.0
+ELLEN,A,income,Total Revenue,2025-03-31,3124830000.0
+ELLEN,A,income,Total Revenue,2026-03-31,3415820000.0
 ELLEN,Q,income,Basic EPS,2025-09-30,2.61
 ELLEN,Q,income,Basic EPS,2025-12-31,1.85
 ELLEN,Q,income,Basic EPS,2026-03-31,1.62
@@ -109,8 +109,8 @@ ELLEN,Q,income,Pretax Income,2025-12-31,342190000.0
 ELLEN,Q,income,Pretax Income,2026-03-31,332850000.0
 ELLEN,Q,income,Pretax Income,2026-06-30,464580000.0
 ELLEN,Q,income,Pretax Income,2026-09-30,479240000.0
-ELLEN,Q,income,Total Revenue,2025-09-30,891730000.0
+ELLEN,Q,income,Total Revenue,2025-09-30,126110000.0
 ELLEN,Q,income,Total Revenue,2025-12-31,813460000.0
 ELLEN,Q,income,Total Revenue,2026-03-31,874330000.0
 ELLEN,Q,income,Total Revenue,2026-06-30,987160000.0
-ELLEN,Q,income,Total Revenue,2026-09-30,1143180000.0
+ELLEN,Q,income,Total Revenue,2026-09-30,171110000.0

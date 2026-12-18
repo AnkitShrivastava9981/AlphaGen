@@ -63,10 +63,10 @@ MCX,A,income,Pretax Income,2023-03-31,1905700000.0
 MCX,A,income,Pretax Income,2024-03-31,1019800000.0
 MCX,A,income,Pretax Income,2025-03-31,6994000000.0
 MCX,A,income,Pretax Income,2026-03-31,16903300000.0
-MCX,A,income,Total Revenue,2023-03-31,4476900000.0
-MCX,A,income,Total Revenue,2024-03-31,5835400000.0
-MCX,A,income,Total Revenue,2025-03-31,9944900000.0
-MCX,A,income,Total Revenue,2026-03-31,21177100000.0
+MCX,A,income,Total Revenue,2023-03-31,5135100000.0
+MCX,A,income,Total Revenue,2024-03-31,6835500000.0
+MCX,A,income,Total Revenue,2025-03-31,11126600000.0
+MCX,A,income,Total Revenue,2026-03-31,23020000000.0
 MCX,Q,income,Basic EPS,2025-09-30,7.74
 MCX,Q,income,Basic EPS,2025-12-31,3.146
 MCX,Q,income,Basic EPS,2026-03-31,20.78
@@ -108,6 +108,7 @@ MCX,Q,income,Pretax Income,2026-03-31,6817900000.0
 MCX,Q,income,Pretax Income,2026-06-30,5231300000.0
 MCX,Q,income,Pretax Income,2026-09-30,6392400000.0
 MCX,Q,income,Total Revenue,2025-06-30,3732100000.0
+MCX,Q,income,Total Revenue,2025-09-30,3742300000.0
 MCX,Q,income,Total Revenue,2025-12-31,6656200000.0
 MCX,Q,income,Total Revenue,2026-03-31,8889400000.0
 MCX,Q,income,Total Revenue,2026-06-30,7020000000.0

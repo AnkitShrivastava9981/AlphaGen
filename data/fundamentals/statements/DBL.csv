@@ -67,22 +67,22 @@ DBL,A,income,Pretax Income,2023-03-31,1034224000.0
 DBL,A,income,Pretax Income,2024-03-31,4917691000.0
 DBL,A,income,Pretax Income,2025-03-31,9811003000.0
 DBL,A,income,Pretax Income,2026-03-31,14611905000.0
-DBL,A,income,Total Revenue,2023-03-31,103331303000.0
-DBL,A,income,Total Revenue,2024-03-31,117364634000.0
-DBL,A,income,Total Revenue,2025-03-31,104307794000.0
-DBL,A,income,Total Revenue,2026-03-31,82177178000.0
+DBL,A,income,Total Revenue,2023-03-31,106436445000.0
+DBL,A,income,Total Revenue,2024-03-31,120119043000.0
+DBL,A,income,Total Revenue,2025-03-31,113167200000.0
+DBL,A,income,Total Revenue,2026-03-31,89839312000.0
 DBL,Q,income,Basic EPS,2025-06-30,17.06
-DBL,Q,income,Basic EPS,2025-09-30,14.64
+DBL,Q,income,Basic EPS,2025-09-30,13.52239
 DBL,Q,income,Basic EPS,2025-12-31,48.57
 DBL,Q,income,Basic EPS,2026-03-31,7.62
 DBL,Q,income,Basic EPS,2026-06-30,7.88
-DBL,Q,income,Basic EPS,2026-09-30,6.24
+DBL,Q,income,Basic EPS,2026-09-30,6.896751
 DBL,Q,income,Diluted EPS,2025-06-30,17.06
-DBL,Q,income,Diluted EPS,2025-09-30,14.64
+DBL,Q,income,Diluted EPS,2025-09-30,13.52239
 DBL,Q,income,Diluted EPS,2025-12-31,48.57
 DBL,Q,income,Diluted EPS,2026-03-31,7.62
 DBL,Q,income,Diluted EPS,2026-06-30,7.88
-DBL,Q,income,Diluted EPS,2026-09-30,6.24
+DBL,Q,income,Diluted EPS,2026-09-30,6.896751
 DBL,Q,income,EBITDA,2025-06-30,9060431000.0
 DBL,Q,income,EBITDA,2025-09-30,6619251000.0
 DBL,Q,income,EBITDA,2025-12-31,11368609000.0
@@ -121,7 +121,7 @@ DBL,Q,income,Pretax Income,2026-06-30,1571405000.0
 DBL,Q,income,Pretax Income,2026-09-30,1781665000.0
 DBL,Q,income,Total Revenue,2025-06-30,26203390000.0
 DBL,Q,income,Total Revenue,2025-09-30,19258887000.0
-DBL,Q,income,Total Revenue,2025-12-31,21378969000.0
+DBL,Q,income,Total Revenue,2025-12-31,2137896900000.0
 DBL,Q,income,Total Revenue,2026-03-31,22998066000.0
 DBL,Q,income,Total Revenue,2026-06-30,23777767000.0
 DBL,Q,income,Total Revenue,2026-09-30,22503634000.0

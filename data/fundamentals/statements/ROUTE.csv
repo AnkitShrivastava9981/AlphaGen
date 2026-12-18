@@ -68,11 +68,13 @@ ROUTE,A,income,Total Revenue,2024-03-31,40232900000.0
 ROUTE,A,income,Total Revenue,2025-03-31,45756200000.0
 ROUTE,A,income,Total Revenue,2026-03-31,44082100000.0
 ROUTE,Q,income,Basic EPS,2025-06-30,8.45
+ROUTE,Q,income,Basic EPS,2025-09-30,-3.37
 ROUTE,Q,income,Basic EPS,2025-12-31,15.51
 ROUTE,Q,income,Basic EPS,2026-03-31,17.35
 ROUTE,Q,income,Basic EPS,2026-06-30,9.94
 ROUTE,Q,income,Basic EPS,2026-09-30,12.63
 ROUTE,Q,income,Diluted EPS,2025-06-30,8.45
+ROUTE,Q,income,Diluted EPS,2025-09-30,-3.37
 ROUTE,Q,income,Diluted EPS,2025-12-31,15.51
 ROUTE,Q,income,Diluted EPS,2026-03-31,17.35
 ROUTE,Q,income,Diluted EPS,2026-06-30,9.94
@@ -108,6 +110,7 @@ ROUTE,Q,income,Pretax Income,2026-03-31,1392700000.0
 ROUTE,Q,income,Pretax Income,2026-06-30,914700000.0
 ROUTE,Q,income,Pretax Income,2026-09-30,1009300000.0
 ROUTE,Q,income,Total Revenue,2025-06-30,10508300000.0
+ROUTE,Q,income,Total Revenue,2025-09-30,11194200000.0
 ROUTE,Q,income,Total Revenue,2025-12-31,11070600000.0
 ROUTE,Q,income,Total Revenue,2026-03-31,11309000000.0
 ROUTE,Q,income,Total Revenue,2026-06-30,11515100000.0

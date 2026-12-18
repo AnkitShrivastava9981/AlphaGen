@@ -68,11 +68,13 @@ TANLA,A,income,Total Revenue,2024-03-31,39277912000.0
 TANLA,A,income,Total Revenue,2025-03-31,40277215000.0
 TANLA,A,income,Total Revenue,2026-03-31,44177064000.0
 TANLA,Q,income,Basic EPS,2025-06-30,8.82
+TANLA,Q,income,Basic EPS,2025-09-30,9.43
 TANLA,Q,income,Basic EPS,2025-12-31,9.95
 TANLA,Q,income,Basic EPS,2026-03-31,10.18
 TANLA,Q,income,Basic EPS,2026-06-30,10.77
 TANLA,Q,income,Basic EPS,2026-09-30,11.09
 TANLA,Q,income,Diluted EPS,2025-06-30,8.8
+TANLA,Q,income,Diluted EPS,2025-09-30,9.38
 TANLA,Q,income,Diluted EPS,2025-12-31,9.91
 TANLA,Q,income,Diluted EPS,2026-03-31,10.14
 TANLA,Q,income,Diluted EPS,2026-06-30,10.75
@@ -108,6 +110,7 @@ TANLA,Q,income,Pretax Income,2026-03-31,1666518000.0
 TANLA,Q,income,Pretax Income,2026-06-30,1812801000.0
 TANLA,Q,income,Pretax Income,2026-09-30,1872978000.0
 TANLA,Q,income,Total Revenue,2025-06-30,10406557000.0
+TANLA,Q,income,Total Revenue,2025-09-30,10784756000.0
 TANLA,Q,income,Total Revenue,2025-12-31,11210356000.0
 TANLA,Q,income,Total Revenue,2026-03-31,11775395000.0
 TANLA,Q,income,Total Revenue,2026-06-30,12263914000.0

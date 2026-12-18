@@ -31,9 +31,13 @@ ZEEL,A,cashflow,Operating Cash Flow,2023-03-31,1290000000.0
 ZEEL,A,cashflow,Operating Cash Flow,2024-03-31,7144000000.0
 ZEEL,A,cashflow,Operating Cash Flow,2025-03-31,11860000000.0
 ZEEL,A,cashflow,Operating Cash Flow,2026-03-31,7081000000.0
+ZEEL,A,income,Basic EPS,2023-03-31,0.5
+ZEEL,A,income,Basic EPS,2024-03-31,1.47
+ZEEL,A,income,Basic EPS,2025-03-31,7.08
+ZEEL,A,income,Basic EPS,2026-03-31,2.82
 ZEEL,A,income,Diluted EPS,2023-03-31,0.5
 ZEEL,A,income,Diluted EPS,2024-03-31,1.47
-ZEEL,A,income,Diluted EPS,2025-03-31,7.08
+ZEEL,A,income,Diluted EPS,2025-03-31,7.016412
 ZEEL,A,income,Diluted EPS,2026-03-31,2.82
 ZEEL,A,income,EBITDA,2023-03-31,8796000000.0
 ZEEL,A,income,EBITDA,2024-03-31,7699000000.0
@@ -61,14 +65,16 @@ ZEEL,A,income,Pretax Income,2025-03-31,9261000000.0
 ZEEL,A,income,Pretax Income,2026-03-31,2736000000.0
 ZEEL,A,income,Total Revenue,2023-03-31,80879000000.0
 ZEEL,A,income,Total Revenue,2024-03-31,86372000000.0
-ZEEL,A,income,Total Revenue,2025-03-31,82801000000.0
-ZEEL,A,income,Total Revenue,2026-03-31,80880000000.0
+ZEEL,A,income,Total Revenue,2025-03-31,82941000000.0
+ZEEL,A,income,Total Revenue,2026-03-31,80989000000.0
 ZEEL,Q,income,Basic EPS,2025-06-30,1.5
+ZEEL,Q,income,Basic EPS,2025-09-30,0.79
 ZEEL,Q,income,Basic EPS,2025-12-31,1.62
 ZEEL,Q,income,Basic EPS,2026-03-31,-1.08
 ZEEL,Q,income,Basic EPS,2026-06-30,0.79
 ZEEL,Q,income,Basic EPS,2026-09-30,0.5
 ZEEL,Q,income,Diluted EPS,2025-06-30,1.5
+ZEEL,Q,income,Diluted EPS,2025-09-30,0.79
 ZEEL,Q,income,Diluted EPS,2025-12-31,1.62
 ZEEL,Q,income,Diluted EPS,2026-03-31,-1.08
 ZEEL,Q,income,Diluted EPS,2026-06-30,0.79

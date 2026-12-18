@@ -36,7 +36,7 @@ GPPL,A,income,Basic EPS,2024-03-31,7.074302
 GPPL,A,income,Basic EPS,2025-03-31,8.21
 GPPL,A,income,Basic EPS,2026-03-31,10.66
 GPPL,A,income,Diluted EPS,2023-03-31,6.48
-GPPL,A,income,Diluted EPS,2024-03-31,7.074302
+GPPL,A,income,Diluted EPS,2024-03-31,7.071233
 GPPL,A,income,Diluted EPS,2025-03-31,8.21
 GPPL,A,income,Diluted EPS,2026-03-31,10.66
 GPPL,A,income,EBITDA,2023-03-31,5369450000.0
@@ -63,16 +63,18 @@ GPPL,A,income,Pretax Income,2023-03-31,4132270000.0
 GPPL,A,income,Pretax Income,2024-03-31,4794830000.0
 GPPL,A,income,Pretax Income,2025-03-31,5523820000.0
 GPPL,A,income,Pretax Income,2026-03-31,6893320000.0
-GPPL,A,income,Total Revenue,2023-03-31,8462540000.0
-GPPL,A,income,Total Revenue,2024-03-31,9206790000.0
-GPPL,A,income,Total Revenue,2025-03-31,9142170000.0
-GPPL,A,income,Total Revenue,2026-03-31,10256570000.0
+GPPL,A,income,Total Revenue,2023-03-31,9169500000.0
+GPPL,A,income,Total Revenue,2024-03-31,9884290000.0
+GPPL,A,income,Total Revenue,2025-03-31,9860430000.0
+GPPL,A,income,Total Revenue,2026-03-31,11583780000.0
 GPPL,Q,income,Basic EPS,2025-06-30,2.16
+GPPL,Q,income,Basic EPS,2025-09-30,3.32
 GPPL,Q,income,Basic EPS,2025-12-31,2.23
 GPPL,Q,income,Basic EPS,2026-03-31,2.95
 GPPL,Q,income,Basic EPS,2026-06-30,3.06
 GPPL,Q,income,Basic EPS,2026-09-30,3.16
 GPPL,Q,income,Diluted EPS,2025-06-30,2.16
+GPPL,Q,income,Diluted EPS,2025-09-30,3.32
 GPPL,Q,income,Diluted EPS,2025-12-31,2.23
 GPPL,Q,income,Diluted EPS,2026-03-31,2.95
 GPPL,Q,income,Diluted EPS,2026-06-30,3.06

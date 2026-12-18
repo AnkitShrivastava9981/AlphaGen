@@ -67,15 +67,17 @@ IKS,A,income,Pretax Income,2024-03-31,4416680000.0
 IKS,A,income,Pretax Income,2025-03-31,6062820000.0
 IKS,A,income,Pretax Income,2026-03-31,9049150000.0
 IKS,A,income,Total Revenue,2023-03-31,10313000000.0
-IKS,A,income,Total Revenue,2024-03-31,18169090000.0
+IKS,A,income,Total Revenue,2024-03-31,18179280000.0
 IKS,A,income,Total Revenue,2025-03-31,26639940000.0
 IKS,A,income,Total Revenue,2026-03-31,31937880000.0
 IKS,Q,income,Basic EPS,2025-06-30,9.07
+IKS,Q,income,Basic EPS,2025-09-30,10.81
 IKS,Q,income,Basic EPS,2025-12-31,10.96
 IKS,Q,income,Basic EPS,2026-03-31,12.31
 IKS,Q,income,Basic EPS,2026-06-30,11.56
 IKS,Q,income,Basic EPS,2026-09-30,12.98
 IKS,Q,income,Diluted EPS,2025-06-30,8.85
+IKS,Q,income,Diluted EPS,2025-09-30,10.58
 IKS,Q,income,Diluted EPS,2025-12-31,10.73
 IKS,Q,income,Diluted EPS,2026-03-31,12.06
 IKS,Q,income,Diluted EPS,2026-06-30,11.32
@@ -111,6 +113,7 @@ IKS,Q,income,Pretax Income,2026-03-31,2529550000.0
 IKS,Q,income,Pretax Income,2026-06-30,2509440000.0
 IKS,Q,income,Pretax Income,2026-09-30,2732060000.0
 IKS,Q,income,Total Revenue,2025-06-30,7400950000.0
+IKS,Q,income,Total Revenue,2025-09-30,7810910000.0
 IKS,Q,income,Total Revenue,2025-12-31,8149500000.0
 IKS,Q,income,Total Revenue,2026-03-31,8576520000.0
 IKS,Q,income,Total Revenue,2026-06-30,8936290000.0

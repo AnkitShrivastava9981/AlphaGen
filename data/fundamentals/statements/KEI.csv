@@ -31,11 +31,11 @@ KEI,A,cashflow,Operating Cash Flow,2023-03-31,5139070000.0
 KEI,A,cashflow,Operating Cash Flow,2024-03-31,6105030000.0
 KEI,A,cashflow,Operating Cash Flow,2025-03-31,-322130000.0
 KEI,A,cashflow,Operating Cash Flow,2026-03-31,8399540000.0
-KEI,A,income,Basic EPS,2023-03-31,52.94
+KEI,A,income,Basic EPS,2023-03-31,52.943469
 KEI,A,income,Basic EPS,2024-03-31,64.37
 KEI,A,income,Basic EPS,2025-03-31,75.65
 KEI,A,income,Basic EPS,2026-03-31,96.09
-KEI,A,income,Diluted EPS,2023-03-31,52.86
+KEI,A,income,Diluted EPS,2023-03-31,52.865163
 KEI,A,income,Diluted EPS,2024-03-31,64.25
 KEI,A,income,Diluted EPS,2025-03-31,75.55
 KEI,A,income,Diluted EPS,2026-03-31,96.02
@@ -63,16 +63,18 @@ KEI,A,income,Pretax Income,2023-03-31,6420070000.0
 KEI,A,income,Pretax Income,2024-03-31,7810830000.0
 KEI,A,income,Pretax Income,2025-03-31,9369700000.0
 KEI,A,income,Pretax Income,2026-03-31,12323270000.0
-KEI,A,income,Total Revenue,2023-03-31,68532490000.0
-KEI,A,income,Total Revenue,2024-03-31,80379490000.0
-KEI,A,income,Total Revenue,2025-03-31,96080250000.0
-KEI,A,income,Total Revenue,2026-03-31,115736020000.0
+KEI,A,income,Total Revenue,2023-03-31,69081740000.0
+KEI,A,income,Total Revenue,2024-03-31,81207280000.0
+KEI,A,income,Total Revenue,2025-03-31,97358770000.0
+KEI,A,income,Total Revenue,2026-03-31,117477650000.0
 KEI,Q,income,Basic EPS,2025-06-30,20.49
+KEI,Q,income,Basic EPS,2025-09-30,21.3
 KEI,Q,income,Basic EPS,2025-12-31,24.57
 KEI,Q,income,Basic EPS,2026-03-31,29.74
 KEI,Q,income,Basic EPS,2026-06-30,28.68
 KEI,Q,income,Basic EPS,2026-09-30,27.45
 KEI,Q,income,Diluted EPS,2025-06-30,20.47
+KEI,Q,income,Diluted EPS,2025-09-30,21.28
 KEI,Q,income,Diluted EPS,2025-12-31,24.55
 KEI,Q,income,Diluted EPS,2026-03-31,29.72
 KEI,Q,income,Diluted EPS,2026-06-30,28.66
@@ -108,6 +110,7 @@ KEI,Q,income,Pretax Income,2026-03-31,3771510000.0
 KEI,Q,income,Pretax Income,2026-06-30,3691640000.0
 KEI,Q,income,Pretax Income,2026-09-30,3532300000.0
 KEI,Q,income,Total Revenue,2025-06-30,25903160000.0
+KEI,Q,income,Total Revenue,2025-09-30,27263490000.0
 KEI,Q,income,Total Revenue,2025-12-31,29547040000.0
 KEI,Q,income,Total Revenue,2026-03-31,34763960000.0
 KEI,Q,income,Total Revenue,2026-06-30,31853420000.0

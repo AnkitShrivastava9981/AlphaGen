@@ -67,10 +67,10 @@ GAEL,A,income,Pretax Income,2023-03-31,4411300000.0
 GAEL,A,income,Pretax Income,2024-03-31,4475700000.0
 GAEL,A,income,Pretax Income,2025-03-31,3409400000.0
 GAEL,A,income,Pretax Income,2026-03-31,4044100000.0
-GAEL,A,income,Total Revenue,2023-03-31,48742000000.0
-GAEL,A,income,Total Revenue,2024-03-31,48996400000.0
-GAEL,A,income,Total Revenue,2025-03-31,45829200000.0
-GAEL,A,income,Total Revenue,2026-03-31,56935800000.0
+GAEL,A,income,Total Revenue,2023-03-31,49089900000.0
+GAEL,A,income,Total Revenue,2024-03-31,49267000000.0
+GAEL,A,income,Total Revenue,2025-03-31,46125800000.0
+GAEL,A,income,Total Revenue,2026-03-31,57286000000.0
 GAEL,Q,income,Basic EPS,2025-09-30,0.83
 GAEL,Q,income,Basic EPS,2025-12-31,1.44
 GAEL,Q,income,Basic EPS,2026-03-31,2.95
@@ -111,6 +111,7 @@ GAEL,Q,income,Pretax Income,2025-12-31,882000000.0
 GAEL,Q,income,Pretax Income,2026-03-31,1797500000.0
 GAEL,Q,income,Pretax Income,2026-06-30,2352800000.0
 GAEL,Q,income,Pretax Income,2026-09-30,1771900000.0
+GAEL,Q,income,Total Revenue,2025-06-30,12912300000.0
 GAEL,Q,income,Total Revenue,2025-09-30,14866900000.0
 GAEL,Q,income,Total Revenue,2025-12-31,14841700000.0
 GAEL,Q,income,Total Revenue,2026-03-31,14665100000.0

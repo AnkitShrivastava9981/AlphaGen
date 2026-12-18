@@ -67,10 +67,10 @@ MBAPL,A,income,Pretax Income,2023-03-31,1761690000.0
 MBAPL,A,income,Pretax Income,2024-03-31,522682000.0
 MBAPL,A,income,Pretax Income,2025-03-31,946215000.0
 MBAPL,A,income,Pretax Income,2026-03-31,1740532000.0
-MBAPL,A,income,Total Revenue,2023-03-31,5080948000.0
-MBAPL,A,income,Total Revenue,2024-03-31,4927781000.0
-MBAPL,A,income,Total Revenue,2025-03-31,6909066000.0
-MBAPL,A,income,Total Revenue,2026-03-31,11957404000.0
+MBAPL,A,income,Total Revenue,2023-03-31,9820524000.0
+MBAPL,A,income,Total Revenue,2024-03-31,8169464000.0
+MBAPL,A,income,Total Revenue,2025-03-31,10591670000.0
+MBAPL,A,income,Total Revenue,2026-03-31,18669803000.0
 MBAPL,Q,income,Basic EPS,2025-06-30,0.128
 MBAPL,Q,income,Basic EPS,2025-09-30,0.7
 MBAPL,Q,income,Basic EPS,2025-12-31,0.724
@@ -121,6 +121,7 @@ MBAPL,Q,income,Pretax Income,2026-06-30,442542000.0
 MBAPL,Q,income,Pretax Income,2026-09-30,1041720000.0
 MBAPL,Q,income,Total Revenue,2025-03-31,2967896000.0
 MBAPL,Q,income,Total Revenue,2025-06-30,4096863000.0
+MBAPL,Q,income,Total Revenue,2025-09-30,4501901000.0
 MBAPL,Q,income,Total Revenue,2025-12-31,6123894000.0
 MBAPL,Q,income,Total Revenue,2026-03-31,3947145000.0
 MBAPL,Q,income,Total Revenue,2026-06-30,4163008000.0

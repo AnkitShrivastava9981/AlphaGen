@@ -68,11 +68,13 @@ CDSL,A,income,Total Revenue,2024-03-31,8122566000.0
 CDSL,A,income,Total Revenue,2025-03-31,10822826000.0
 CDSL,A,income,Total Revenue,2026-03-31,11449187000.0
 CDSL,Q,income,Basic EPS,2025-06-30,4.9
+CDSL,Q,income,Basic EPS,2025-09-30,6.71
 CDSL,Q,income,Basic EPS,2025-12-31,6.38
 CDSL,Q,income,Basic EPS,2026-03-31,3.84
 CDSL,Q,income,Basic EPS,2026-06-30,5.62
 CDSL,Q,income,Basic EPS,2026-09-30,8.32
 CDSL,Q,income,Diluted EPS,2025-06-30,4.9
+CDSL,Q,income,Diluted EPS,2025-09-30,6.71
 CDSL,Q,income,Diluted EPS,2025-12-31,6.38
 CDSL,Q,income,Diluted EPS,2026-03-31,3.84
 CDSL,Q,income,Diluted EPS,2026-06-30,5.62

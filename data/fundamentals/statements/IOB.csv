@@ -64,11 +64,13 @@ IOB,A,income,Total Revenue,2024-03-31,155022553000.0
 IOB,A,income,Total Revenue,2025-03-31,165040363000.0
 IOB,A,income,Total Revenue,2026-03-31,184184259000.0
 IOB,Q,income,Basic EPS,2025-06-30,0.61
+IOB,Q,income,Basic EPS,2025-09-30,0.65
 IOB,Q,income,Basic EPS,2025-12-31,0.71
 IOB,Q,income,Basic EPS,2026-03-31,0.81
 IOB,Q,income,Basic EPS,2026-06-30,0.89
 IOB,Q,income,Basic EPS,2026-09-30,1.02
 IOB,Q,income,Diluted EPS,2025-06-30,0.61
+IOB,Q,income,Diluted EPS,2025-09-30,0.65
 IOB,Q,income,Diluted EPS,2025-12-31,0.71
 IOB,Q,income,Diluted EPS,2026-03-31,0.81
 IOB,Q,income,Diluted EPS,2026-06-30,0.89

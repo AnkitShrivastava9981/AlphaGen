@@ -35,11 +35,11 @@ IRCON,A,cashflow,Operating Cash Flow,2023-03-31,-2779200000.0
 IRCON,A,cashflow,Operating Cash Flow,2024-03-31,-785500000.0
 IRCON,A,cashflow,Operating Cash Flow,2025-03-31,-11095300000.0
 IRCON,A,cashflow,Operating Cash Flow,2026-03-31,-6175800000.0
-IRCON,A,income,Basic EPS,2023-03-31,8.14
+IRCON,A,income,Basic EPS,2023-03-31,8.136281
 IRCON,A,income,Basic EPS,2024-03-31,9.88
 IRCON,A,income,Basic EPS,2025-03-31,7.73
 IRCON,A,income,Basic EPS,2026-03-31,6.33
-IRCON,A,income,Diluted EPS,2023-03-31,8.14
+IRCON,A,income,Diluted EPS,2023-03-31,8.136281
 IRCON,A,income,Diluted EPS,2024-03-31,9.88
 IRCON,A,income,Diluted EPS,2025-03-31,7.73
 IRCON,A,income,Diluted EPS,2026-03-31,6.33
@@ -67,10 +67,10 @@ IRCON,A,income,Pretax Income,2023-03-31,8910000000.0
 IRCON,A,income,Pretax Income,2024-03-31,12611300000.0
 IRCON,A,income,Pretax Income,2025-03-31,9390200000.0
 IRCON,A,income,Pretax Income,2026-03-31,7665000000.0
-IRCON,A,income,Total Revenue,2023-03-31,103472800000.0
-IRCON,A,income,Total Revenue,2024-03-31,123011000000.0
-IRCON,A,income,Total Revenue,2025-03-31,105398000000.0
-IRCON,A,income,Total Revenue,2026-03-31,88648800000.0
+IRCON,A,income,Total Revenue,2023-03-31,103679300000.0
+IRCON,A,income,Total Revenue,2024-03-31,125136500000.0
+IRCON,A,income,Total Revenue,2025-03-31,107595800000.0
+IRCON,A,income,Total Revenue,2026-03-31,90710500000.0
 IRCON,Q,income,Basic EPS,2025-09-30,1.47
 IRCON,Q,income,Basic EPS,2025-12-31,1.07
 IRCON,Q,income,Basic EPS,2026-03-31,2.04

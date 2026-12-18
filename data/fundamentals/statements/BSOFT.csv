@@ -68,11 +68,13 @@ BSOFT,A,income,Total Revenue,2024-03-31,52781450000.0
 BSOFT,A,income,Total Revenue,2025-03-31,53752390000.0
 BSOFT,A,income,Total Revenue,2026-03-31,53099580000.0
 BSOFT,Q,income,Basic EPS,2025-06-30,3.81
+BSOFT,Q,income,Basic EPS,2025-09-30,4.16
 BSOFT,Q,income,Basic EPS,2025-12-31,4.28
 BSOFT,Q,income,Basic EPS,2026-03-31,6.27
 BSOFT,Q,income,Basic EPS,2026-06-30,5.72
 BSOFT,Q,income,Basic EPS,2026-09-30,5.67
 BSOFT,Q,income,Diluted EPS,2025-06-30,3.78
+BSOFT,Q,income,Diluted EPS,2025-09-30,4.13
 BSOFT,Q,income,Diluted EPS,2025-12-31,4.26
 BSOFT,Q,income,Diluted EPS,2026-03-31,6.24
 BSOFT,Q,income,Diluted EPS,2026-06-30,5.7
@@ -108,6 +110,7 @@ BSOFT,Q,income,Pretax Income,2026-03-31,2222840000.0
 BSOFT,Q,income,Pretax Income,2026-06-30,2281740000.0
 BSOFT,Q,income,Pretax Income,2026-09-30,2249980000.0
 BSOFT,Q,income,Total Revenue,2025-06-30,12848980000.0
+BSOFT,Q,income,Total Revenue,2025-09-30,13289030000.0
 BSOFT,Q,income,Total Revenue,2025-12-31,13475320000.0
 BSOFT,Q,income,Total Revenue,2026-03-31,13486250000.0
 BSOFT,Q,income,Total Revenue,2026-06-30,13793960000.0

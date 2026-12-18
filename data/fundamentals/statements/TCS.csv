@@ -68,11 +68,13 @@ TCS,A,income,Total Revenue,2024-03-31,2408930000000.0
 TCS,A,income,Total Revenue,2025-03-31,2553240000000.0
 TCS,A,income,Total Revenue,2026-03-31,2670210000000.0
 TCS,Q,income,Basic EPS,2025-06-30,35.27
+TCS,Q,income,Basic EPS,2025-09-30,33.37
 TCS,Q,income,Basic EPS,2025-12-31,29.45
 TCS,Q,income,Basic EPS,2026-03-31,37.94
 TCS,Q,income,Basic EPS,2026-06-30,36.9
 TCS,Q,income,Basic EPS,2026-09-30,38.37
 TCS,Q,income,Diluted EPS,2025-06-30,35.27
+TCS,Q,income,Diluted EPS,2025-09-30,33.37
 TCS,Q,income,Diluted EPS,2025-12-31,29.45
 TCS,Q,income,Diluted EPS,2026-03-31,37.94
 TCS,Q,income,Diluted EPS,2026-06-30,36.9
@@ -108,6 +110,7 @@ TCS,Q,income,Pretax Income,2026-03-31,183620000000.0
 TCS,Q,income,Pretax Income,2026-06-30,179440000000.0
 TCS,Q,income,Pretax Income,2026-09-30,186380000000.0
 TCS,Q,income,Total Revenue,2025-06-30,634370000000.0
+TCS,Q,income,Total Revenue,2025-09-30,657990000000.0
 TCS,Q,income,Total Revenue,2025-12-31,670870000000.0
 TCS,Q,income,Total Revenue,2026-03-31,706980000000.0
 TCS,Q,income,Total Revenue,2026-06-30,722750000000.0

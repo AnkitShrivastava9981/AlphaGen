@@ -64,16 +64,18 @@ ITC,A,income,Pretax Income,2023-03-31,259151200000.0
 ITC,A,income,Pretax Income,2024-03-31,264002800000.0
 ITC,A,income,Pretax Income,2025-03-31,269269400000.0
 ITC,A,income,Pretax Income,2026-03-31,280333900000.0
-ITC,A,income,Total Revenue,2023-03-31,702452200000.0
-ITC,A,income,Total Revenue,2024-03-31,673910400000.0
-ITC,A,income,Total Revenue,2025-03-31,746533200000.0
-ITC,A,income,Total Revenue,2026-03-31,782132800000.0
+ITC,A,income,Total Revenue,2023-03-31,765182100000.0
+ITC,A,income,Total Revenue,2024-03-31,738914300000.0
+ITC,A,income,Total Revenue,2025-03-31,816127800000.0
+ITC,A,income,Total Revenue,2026-03-31,899133300000.0
 ITC,Q,income,Basic EPS,2025-06-30,4.19
+ITC,Q,income,Basic EPS,2025-09-30,4.09
 ITC,Q,income,Basic EPS,2025-12-31,3.94
 ITC,Q,income,Basic EPS,2026-03-31,4.3
 ITC,Q,income,Basic EPS,2026-06-30,3.51
 ITC,Q,income,Basic EPS,2026-09-30,3.32
 ITC,Q,income,Diluted EPS,2025-06-30,4.18
+ITC,Q,income,Diluted EPS,2025-09-30,4.09
 ITC,Q,income,Diluted EPS,2025-12-31,3.94
 ITC,Q,income,Diluted EPS,2026-03-31,4.3
 ITC,Q,income,Diluted EPS,2026-06-30,3.51
@@ -93,6 +95,8 @@ ITC,Q,income,Net Income,2025-12-31,49311900000.0
 ITC,Q,income,Net Income,2026-03-31,53879700000.0
 ITC,Q,income,Net Income,2026-06-30,43941300000.0
 ITC,Q,income,Net Income,2026-09-30,41684000000.0
+ITC,Q,income,Net Income Common Stockholders,2025-03-31,49311900000.0
+ITC,Q,income,Net Income Common Stockholders,2026-03-31,53879700000.0
 ITC,Q,income,Net Income Common Stockholders,2026-06-30,43941300000.0
 ITC,Q,income,Net Income Common Stockholders,2026-09-30,41684000000.0
 ITC,Q,income,Operating Income,2025-06-30,63935100000.0
@@ -106,7 +110,8 @@ ITC,Q,income,Pretax Income,2026-03-31,71726200000.0
 ITC,Q,income,Pretax Income,2026-06-30,58608500000.0
 ITC,Q,income,Pretax Income,2026-09-30,56946200000.0
 ITC,Q,income,Total Revenue,2025-06-30,213729300000.0
-ITC,Q,income,Total Revenue,2025-12-31,199182400000.0
-ITC,Q,income,Total Revenue,2026-03-31,176288900000.0
-ITC,Q,income,Total Revenue,2026-06-30,190008900000.0
-ITC,Q,income,Total Revenue,2026-09-30,201212400000.0
+ITC,Q,income,Total Revenue,2025-09-30,212558600000.0
+ITC,Q,income,Total Revenue,2025-12-31,217066400000.0
+ITC,Q,income,Total Revenue,2026-03-31,238214800000.0
+ITC,Q,income,Total Revenue,2026-06-30,295233000000.0
+ITC,Q,income,Total Revenue,2026-09-30,305784000000.0

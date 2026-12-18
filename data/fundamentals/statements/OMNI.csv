@@ -37,7 +37,7 @@ OMNI,A,cashflow,Operating Cash Flow,2025-03-31,-689850000.0
 OMNI,A,cashflow,Operating Cash Flow,2026-03-31,-19820000.0
 OMNI,A,income,Basic EPS,2023-03-31,2.611227
 OMNI,A,income,Basic EPS,2024-03-31,1.528957
-OMNI,A,income,Basic EPS,2025-03-31,4.169186
+OMNI,A,income,Basic EPS,2025-03-31,3.548833
 OMNI,A,income,Basic EPS,2026-03-31,7.45
 OMNI,A,income,Diluted EPS,2023-03-31,2.611227
 OMNI,A,income,Diluted EPS,2024-03-31,1.528957
@@ -67,10 +67,10 @@ OMNI,A,income,Pretax Income,2023-03-31,439660000.0
 OMNI,A,income,Pretax Income,2024-03-31,314860000.0
 OMNI,A,income,Pretax Income,2025-03-31,561870000.0
 OMNI,A,income,Pretax Income,2026-03-31,1078730000.0
-OMNI,A,income,Total Revenue,2023-03-31,1650760000.0
-OMNI,A,income,Total Revenue,2024-03-31,1658310000.0
-OMNI,A,income,Total Revenue,2025-03-31,3202860000.0
-OMNI,A,income,Total Revenue,2026-03-31,4864650000.0
+OMNI,A,income,Total Revenue,2023-03-31,1773310000.0
+OMNI,A,income,Total Revenue,2024-03-31,1781800000.0
+OMNI,A,income,Total Revenue,2025-03-31,3429130000.0
+OMNI,A,income,Total Revenue,2026-03-31,5112990000.0
 OMNI,Q,income,Basic EPS,2025-09-30,2.15
 OMNI,Q,income,Basic EPS,2025-12-31,1.800656
 OMNI,Q,income,Basic EPS,2026-03-31,2.65

@@ -63,10 +63,10 @@ CAMS,A,income,Pretax Income,2023-03-31,3801873000.0
 CAMS,A,income,Pretax Income,2024-03-31,4668451000.0
 CAMS,A,income,Pretax Income,2025-03-31,6186627000.0
 CAMS,A,income,Pretax Income,2026-03-31,6285533000.0
-CAMS,A,income,Total Revenue,2023-03-31,9718272000.0
-CAMS,A,income,Total Revenue,2024-03-31,11365181000.0
-CAMS,A,income,Total Revenue,2025-03-31,14224833000.0
-CAMS,A,income,Total Revenue,2026-03-31,15162490000.0
+CAMS,A,income,Total Revenue,2023-03-31,9986402000.0
+CAMS,A,income,Total Revenue,2024-03-31,11771662000.0
+CAMS,A,income,Total Revenue,2025-03-31,14751199000.0
+CAMS,A,income,Total Revenue,2026-03-31,15674161000.0
 CAMS,Q,income,Basic EPS,2025-09-30,4.65
 CAMS,Q,income,Basic EPS,2025-12-31,5.07
 CAMS,Q,income,Basic EPS,2026-03-31,5.1
@@ -108,7 +108,8 @@ CAMS,Q,income,Pretax Income,2026-03-31,1660784000.0
 CAMS,Q,income,Pretax Income,2026-06-30,1730480000.0
 CAMS,Q,income,Pretax Income,2026-09-30,1742607000.0
 CAMS,Q,income,Total Revenue,2025-06-30,3541519000.0
-CAMS,Q,income,Total Revenue,2025-12-31,3901390000.0
-CAMS,Q,income,Total Revenue,2026-03-31,3952202000.0
-CAMS,Q,income,Total Revenue,2026-06-30,3950295000.0
-CAMS,Q,income,Total Revenue,2026-09-30,4144657000.0
+CAMS,Q,income,Total Revenue,2025-09-30,3889397000.0
+CAMS,Q,income,Total Revenue,2025-12-31,4030188000.0
+CAMS,Q,income,Total Revenue,2026-03-31,4081579000.0
+CAMS,Q,income,Total Revenue,2026-06-30,4116112000.0
+CAMS,Q,income,Total Revenue,2026-09-30,4281570000.0

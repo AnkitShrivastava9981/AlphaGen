@@ -35,12 +35,12 @@ BEML,A,cashflow,Operating Cash Flow,2023-03-31,5599761000.0
 BEML,A,cashflow,Operating Cash Flow,2024-03-31,4577100000.0
 BEML,A,cashflow,Operating Cash Flow,2025-03-31,989419000.0
 BEML,A,cashflow,Operating Cash Flow,2026-03-31,1182255000.0
-BEML,A,income,Basic EPS,2023-03-31,37.920566
-BEML,A,income,Basic EPS,2024-03-31,67.670929
+BEML,A,income,Basic EPS,2023-03-31,18.960283
+BEML,A,income,Basic EPS,2024-03-31,33.835464
 BEML,A,income,Basic EPS,2025-03-31,35.127628
 BEML,A,income,Basic EPS,2026-03-31,16.997635
-BEML,A,income,Diluted EPS,2023-03-31,37.920566
-BEML,A,income,Diluted EPS,2024-03-31,67.670929
+BEML,A,income,Diluted EPS,2023-03-31,18.960283
+BEML,A,income,Diluted EPS,2024-03-31,33.835464
 BEML,A,income,Diluted EPS,2025-03-31,35.127628
 BEML,A,income,Diluted EPS,2026-03-31,16.997635
 BEML,A,income,EBITDA,2023-03-31,3910147000.0
@@ -67,10 +67,10 @@ BEML,A,income,Pretax Income,2023-03-31,2777099000.0
 BEML,A,income,Pretax Income,2024-03-31,3816247000.0
 BEML,A,income,Pretax Income,2025-03-31,4037612000.0
 BEML,A,income,Pretax Income,2026-03-31,1995616000.0
-BEML,A,income,Total Revenue,2023-03-31,37997299000.0
-BEML,A,income,Total Revenue,2024-03-31,39653790000.0
-BEML,A,income,Total Revenue,2025-03-31,38392343000.0
-BEML,A,income,Total Revenue,2026-03-31,41542172000.0
+BEML,A,income,Total Revenue,2023-03-31,38989469000.0
+BEML,A,income,Total Revenue,2024-03-31,40543245000.0
+BEML,A,income,Total Revenue,2025-03-31,40222227000.0
+BEML,A,income,Total Revenue,2026-03-31,43505255000.0
 BEML,Q,income,Basic EPS,2025-09-30,5.77
 BEML,Q,income,Basic EPS,2025-12-31,-2.69
 BEML,Q,income,Basic EPS,2026-03-31,71.59
@@ -112,6 +112,7 @@ BEML,Q,income,Pretax Income,2026-03-31,2449500000.0
 BEML,Q,income,Pretax Income,2026-06-30,-337100000.0
 BEML,Q,income,Pretax Income,2026-09-30,477000000.0
 BEML,Q,income,Total Revenue,2025-06-30,6339900000.0
+BEML,Q,income,Total Revenue,2025-09-30,8390900000.0
 BEML,Q,income,Total Revenue,2025-12-31,10832700000.0
 BEML,Q,income,Total Revenue,2026-03-31,17941700000.0
 BEML,Q,income,Total Revenue,2026-06-30,8196200000.0

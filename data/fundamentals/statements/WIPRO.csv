@@ -35,7 +35,7 @@ WIPRO,A,cashflow,Operating Cash Flow,2023-03-31,130601000000.0
 WIPRO,A,cashflow,Operating Cash Flow,2024-03-31,176216000000.0
 WIPRO,A,cashflow,Operating Cash Flow,2025-03-31,169426000000.0
 WIPRO,A,cashflow,Operating Cash Flow,2026-03-31,149316000000.0
-WIPRO,A,income,Basic EPS,2023-03-31,10.365
+WIPRO,A,income,Basic EPS,2023-03-31,10.36
 WIPRO,A,income,Basic EPS,2024-03-31,10.44
 WIPRO,A,income,Basic EPS,2025-03-31,12.56
 WIPRO,A,income,Basic EPS,2026-03-31,12.6
@@ -55,6 +55,7 @@ WIPRO,A,income,Net Income,2023-03-31,113500000000.0
 WIPRO,A,income,Net Income,2024-03-31,110452000000.0
 WIPRO,A,income,Net Income,2025-03-31,131354000000.0
 WIPRO,A,income,Net Income,2026-03-31,131974000000.0
+WIPRO,A,income,Net Income Common Stockholders,2026-03-31,131974000000.0
 WIPRO,A,income,Operating Income,2023-03-31,135134000000.0
 WIPRO,A,income,Operating Income,2024-03-31,135759000000.0
 WIPRO,A,income,Operating Income,2025-03-31,150686000000.0
@@ -68,12 +69,14 @@ WIPRO,A,income,Total Revenue,2024-03-31,897603000000.0
 WIPRO,A,income,Total Revenue,2025-03-31,890884000000.0
 WIPRO,A,income,Total Revenue,2026-03-31,926240000000.0
 WIPRO,Q,income,Basic EPS,2025-06-30,3.18
+WIPRO,Q,income,Basic EPS,2025-09-30,3.1
 WIPRO,Q,income,Basic EPS,2025-12-31,2.98
 WIPRO,Q,income,Basic EPS,2026-03-31,3.34
 WIPRO,Q,income,Basic EPS,2026-06-30,3.2
 WIPRO,Q,income,Basic EPS,2026-09-30,3.23
 WIPRO,Q,income,Diluted EPS,2025-03-31,3.39
 WIPRO,Q,income,Diluted EPS,2025-06-30,3.17
+WIPRO,Q,income,Diluted EPS,2025-09-30,3.09
 WIPRO,Q,income,Diluted EPS,2025-12-31,2.97
 WIPRO,Q,income,Diluted EPS,2026-03-31,3.33
 WIPRO,Q,income,Diluted EPS,2026-06-30,3.2

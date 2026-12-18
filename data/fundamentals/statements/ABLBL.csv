@@ -36,11 +36,13 @@ ABLBL,A,income,Pretax Income,2026-03-31,2202000000.0
 ABLBL,A,income,Total Revenue,2025-03-31,78086000000.0
 ABLBL,A,income,Total Revenue,2026-03-31,83404000000.0
 ABLBL,Q,income,Basic EPS,2025-06-30,0.2
+ABLBL,Q,income,Basic EPS,2025-09-30,0.19
 ABLBL,Q,income,Basic EPS,2025-12-31,0.57
 ABLBL,Q,income,Basic EPS,2026-03-31,0.45
 ABLBL,Q,income,Basic EPS,2026-06-30,0.24
 ABLBL,Q,income,Basic EPS,2026-09-30,0.44
 ABLBL,Q,income,Diluted EPS,2025-06-30,0.2
+ABLBL,Q,income,Diluted EPS,2025-09-30,0.19
 ABLBL,Q,income,Diluted EPS,2025-12-31,0.56
 ABLBL,Q,income,Diluted EPS,2026-03-31,0.45
 ABLBL,Q,income,Diluted EPS,2026-06-30,0.24
@@ -76,6 +78,7 @@ ABLBL,Q,income,Pretax Income,2026-03-31,704300000.0
 ABLBL,Q,income,Pretax Income,2026-06-30,391700000.0
 ABLBL,Q,income,Pretax Income,2026-09-30,704300000.0
 ABLBL,Q,income,Total Revenue,2025-06-30,18405800000.0
+ABLBL,Q,income,Total Revenue,2025-09-30,20379000000.0
 ABLBL,Q,income,Total Revenue,2025-12-31,23431700000.0
 ABLBL,Q,income,Total Revenue,2026-03-31,21741600000.0
 ABLBL,Q,income,Total Revenue,2026-06-30,20457400000.0

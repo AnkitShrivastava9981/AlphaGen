@@ -40,7 +40,7 @@ KMEW,A,income,Basic EPS,2024-03-31,2.839163
 KMEW,A,income,Basic EPS,2025-03-31,4.612
 KMEW,A,income,Basic EPS,2026-03-31,6.914
 KMEW,A,income,Diluted EPS,2023-03-31,4.526
-KMEW,A,income,Diluted EPS,2024-03-31,2.839163
+KMEW,A,income,Diluted EPS,2024-03-31,2.812604
 KMEW,A,income,Diluted EPS,2025-03-31,4.612
 KMEW,A,income,Diluted EPS,2026-03-31,6.902
 KMEW,A,income,EBITDA,2023-03-31,693458000.0
@@ -67,10 +67,10 @@ KMEW,A,income,Pretax Income,2023-03-31,633784000.0
 KMEW,A,income,Pretax Income,2024-03-31,408017000.0
 KMEW,A,income,Pretax Income,2025-03-31,621949000.0
 KMEW,A,income,Pretax Income,2026-03-31,787518000.0
-KMEW,A,income,Total Revenue,2023-03-31,2015296000.0
+KMEW,A,income,Total Revenue,2023-03-31,2029118000.0
 KMEW,A,income,Total Revenue,2024-03-31,1635831000.0
-KMEW,A,income,Total Revenue,2025-03-31,1918101000.0
-KMEW,A,income,Total Revenue,2026-03-31,2509968000.0
+KMEW,A,income,Total Revenue,2025-03-31,2006997000.0
+KMEW,A,income,Total Revenue,2026-03-31,2562801000.0
 KMEW,Q,income,Basic EPS,2025-09-30,0.208
 KMEW,Q,income,Basic EPS,2025-12-31,2.67
 KMEW,Q,income,Basic EPS,2026-03-31,1.926
@@ -112,7 +112,7 @@ KMEW,Q,income,Pretax Income,2026-03-31,173295000.0
 KMEW,Q,income,Pretax Income,2026-06-30,653345000.0
 KMEW,Q,income,Pretax Income,2026-09-30,293527000.0
 KMEW,Q,income,Total Revenue,2025-09-30,501736000.0
-KMEW,Q,income,Total Revenue,2025-12-31,900147000.0
-KMEW,Q,income,Total Revenue,2026-03-31,676173000.0
-KMEW,Q,income,Total Revenue,2026-06-30,1154137000.0
+KMEW,Q,income,Total Revenue,2025-12-31,932392000.0
+KMEW,Q,income,Total Revenue,2026-03-31,781965000.0
+KMEW,Q,income,Total Revenue,2026-06-30,1186187000.0
 KMEW,Q,income,Total Revenue,2026-09-30,708060000.0

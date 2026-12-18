@@ -68,11 +68,13 @@ OFSS,A,income,Total Revenue,2024-03-31,63730000000.0
 OFSS,A,income,Total Revenue,2025-03-31,68468000000.0
 OFSS,A,income,Total Revenue,2026-03-31,76721000000.0
 OFSS,Q,income,Basic EPS,2025-06-30,73.88
+OFSS,Q,income,Basic EPS,2025-09-30,62.84
 OFSS,Q,income,Basic EPS,2025-12-31,70.08
 OFSS,Q,income,Basic EPS,2026-03-31,96.72
 OFSS,Q,income,Basic EPS,2026-06-30,162.59
 OFSS,Q,income,Basic EPS,2026-09-30,80.66
 OFSS,Q,income,Diluted EPS,2025-06-30,73.52
+OFSS,Q,income,Diluted EPS,2025-09-30,62.53
 OFSS,Q,income,Diluted EPS,2025-12-31,69.79
 OFSS,Q,income,Diluted EPS,2026-03-31,96.36
 OFSS,Q,income,Diluted EPS,2026-06-30,162.59
@@ -107,6 +109,7 @@ OFSS,Q,income,Pretax Income,2026-03-31,11201000000.0
 OFSS,Q,income,Pretax Income,2026-06-30,19387000000.0
 OFSS,Q,income,Pretax Income,2026-09-30,9762000000.0
 OFSS,Q,income,Total Revenue,2025-06-30,18522000000.0
+OFSS,Q,income,Total Revenue,2025-09-30,17888000000.0
 OFSS,Q,income,Total Revenue,2025-12-31,19659000000.0
 OFSS,Q,income,Total Revenue,2026-03-31,20652000000.0
 OFSS,Q,income,Total Revenue,2026-06-30,31252000000.0

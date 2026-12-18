@@ -65,10 +65,10 @@ VMM,A,income,Pretax Income,2023-03-31,4305310000.0
 VMM,A,income,Pretax Income,2024-03-31,6209510000.0
 VMM,A,income,Pretax Income,2025-03-31,8492930000.0
 VMM,A,income,Pretax Income,2026-03-31,11250040000.0
-VMM,A,income,Total Revenue,2023-03-31,75629920000.0
-VMM,A,income,Total Revenue,2024-03-31,88919450000.0
-VMM,A,income,Total Revenue,2025-03-31,107005980000.0
-VMM,A,income,Total Revenue,2026-03-31,128705760000.0
+VMM,A,income,Total Revenue,2023-03-31,75860370000.0
+VMM,A,income,Total Revenue,2024-03-31,89119460000.0
+VMM,A,income,Total Revenue,2025-03-31,107163450000.0
+VMM,A,income,Total Revenue,2026-03-31,129063210000.0
 VMM,Q,income,Basic EPS,2025-09-30,0.33
 VMM,Q,income,Basic EPS,2025-12-31,0.67
 VMM,Q,income,Basic EPS,2026-03-31,0.36
@@ -111,6 +111,6 @@ VMM,Q,income,Pretax Income,2026-06-30,3459600000.0
 VMM,Q,income,Pretax Income,2026-09-30,2113100000.0
 VMM,Q,income,Total Revenue,2025-09-30,29814900000.0
 VMM,Q,income,Total Revenue,2025-12-31,36704110000.0
-VMM,Q,income,Total Revenue,2026-03-31,31141030000.0
+VMM,Q,income,Total Revenue,2026-03-31,3114103000000.0
 VMM,Q,income,Total Revenue,2026-06-30,37270100000.0
 VMM,Q,income,Total Revenue,2026-09-30,33985300000.0

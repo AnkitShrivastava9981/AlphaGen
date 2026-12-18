@@ -35,14 +35,14 @@ ITI,A,cashflow,Operating Cash Flow,2023-03-31,-2935418000.0
 ITI,A,cashflow,Operating Cash Flow,2024-03-31,9738207000.0
 ITI,A,cashflow,Operating Cash Flow,2025-03-31,-1353087000.0
 ITI,A,cashflow,Operating Cash Flow,2026-03-31,-333695000.0
-ITI,A,income,Basic EPS,2023-03-31,-3.81
-ITI,A,income,Basic EPS,2024-03-31,-5.92
-ITI,A,income,Basic EPS,2025-03-31,-2.24
-ITI,A,income,Basic EPS,2026-03-31,3.04
-ITI,A,income,Diluted EPS,2023-03-31,-3.81
-ITI,A,income,Diluted EPS,2024-03-31,-5.92
-ITI,A,income,Diluted EPS,2025-03-31,-2.24
-ITI,A,income,Diluted EPS,2026-03-31,3.04
+ITI,A,income,Basic EPS,2023-03-31,-3.810037
+ITI,A,income,Basic EPS,2024-03-31,-5.928597
+ITI,A,income,Basic EPS,2025-03-31,-2.235367
+ITI,A,income,Basic EPS,2026-03-31,3.043372
+ITI,A,income,Diluted EPS,2023-03-31,-3.810037
+ITI,A,income,Diluted EPS,2024-03-31,-5.928597
+ITI,A,income,Diluted EPS,2025-03-31,-2.235367
+ITI,A,income,Diluted EPS,2026-03-31,3.043372
 ITI,A,income,EBITDA,2023-03-31,-1289264000.0
 ITI,A,income,EBITDA,2024-03-31,-3108760000.0
 ITI,A,income,EBITDA,2025-03-31,398884000.0
@@ -67,10 +67,10 @@ ITI,A,income,Pretax Income,2023-03-31,-3598537000.0
 ITI,A,income,Pretax Income,2024-03-31,-5689200000.0
 ITI,A,income,Pretax Income,2025-03-31,-2148904000.0
 ITI,A,income,Pretax Income,2026-03-31,2928351000.0
-ITI,A,income,Total Revenue,2023-03-31,13954253000.0
-ITI,A,income,Total Revenue,2024-03-31,12636300000.0
-ITI,A,income,Total Revenue,2025-03-31,36164211000.0
-ITI,A,income,Total Revenue,2026-03-31,21837211000.0
+ITI,A,income,Total Revenue,2023-03-31,13954451000.0
+ITI,A,income,Total Revenue,2024-03-31,13081302000.0
+ITI,A,income,Total Revenue,2025-03-31,37016210000.0
+ITI,A,income,Total Revenue,2026-03-31,22371219000.0
 ITI,Q,income,Basic EPS,2025-06-30,-0.66
 ITI,Q,income,Basic EPS,2025-09-30,-0.57
 ITI,Q,income,Basic EPS,2025-12-31,-0.26
@@ -120,8 +120,8 @@ ITI,Q,income,Pretax Income,2026-03-31,3751400000.0
 ITI,Q,income,Pretax Income,2026-06-30,-322500000.0
 ITI,Q,income,Pretax Income,2026-09-30,-314400000.0
 ITI,Q,income,Total Revenue,2025-06-30,4980100000.0
-ITI,Q,income,Total Revenue,2025-09-30,5434000000.0
-ITI,Q,income,Total Revenue,2025-12-31,5146500000.0
+ITI,Q,income,Total Revenue,2025-09-30,5582200000.0
+ITI,Q,income,Total Revenue,2025-12-31,5269600000.0
 ITI,Q,income,Total Revenue,2026-03-31,6276500000.0
-ITI,Q,income,Total Revenue,2026-06-30,4250300000.0
-ITI,Q,income,Total Revenue,2026-09-30,4819900000.0
+ITI,Q,income,Total Revenue,2026-06-30,4334000000.0
+ITI,Q,income,Total Revenue,2026-09-30,4952800000.0

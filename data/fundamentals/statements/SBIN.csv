@@ -64,11 +64,13 @@ SBIN,A,income,Total Revenue,2024-03-31,2269138245000.0
 SBIN,A,income,Total Revenue,2025-03-31,2458691264000.0
 SBIN,A,income,Total Revenue,2026-03-31,2602451277000.0
 SBIN,Q,income,Basic EPS,2025-06-30,23.76
+SBIN,Q,income,Basic EPS,2025-09-30,22.81
 SBIN,Q,income,Basic EPS,2025-12-31,23.09
 SBIN,Q,income,Basic EPS,2026-03-31,21.28
 SBIN,Q,income,Basic EPS,2026-06-30,26.12
 SBIN,Q,income,Basic EPS,2026-09-30,27.47
 SBIN,Q,income,Diluted EPS,2025-06-30,23.76
+SBIN,Q,income,Diluted EPS,2025-09-30,22.81
 SBIN,Q,income,Diluted EPS,2025-12-31,23.09
 SBIN,Q,income,Diluted EPS,2026-03-31,21.28
 SBIN,Q,income,Diluted EPS,2026-06-30,26.12

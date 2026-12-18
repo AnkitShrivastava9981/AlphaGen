@@ -68,11 +68,13 @@ IXIGO,A,income,Total Revenue,2024-03-31,6558730000.0
 IXIGO,A,income,Total Revenue,2025-03-31,9142460000.0
 IXIGO,A,income,Total Revenue,2026-03-31,12280390000.0
 IXIGO,Q,income,Basic EPS,2025-06-30,0.49
+IXIGO,Q,income,Basic EPS,2025-09-30,-0.08
 IXIGO,Q,income,Basic EPS,2025-12-31,0.58
 IXIGO,Q,income,Basic EPS,2026-03-31,0.72
 IXIGO,Q,income,Basic EPS,2026-06-30,0.73
 IXIGO,Q,income,Basic EPS,2026-09-30,1.37
 IXIGO,Q,income,Diluted EPS,2025-06-30,0.48
+IXIGO,Q,income,Diluted EPS,2025-09-30,-0.08
 IXIGO,Q,income,Diluted EPS,2025-12-31,0.56
 IXIGO,Q,income,Diluted EPS,2026-03-31,0.71
 IXIGO,Q,income,Diluted EPS,2026-06-30,0.72

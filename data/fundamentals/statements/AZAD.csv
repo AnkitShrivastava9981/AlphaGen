@@ -72,11 +72,13 @@ AZAD,A,income,Total Revenue,2024-03-31,3281220000.0
 AZAD,A,income,Total Revenue,2025-03-31,4437940000.0
 AZAD,A,income,Total Revenue,2026-03-31,5945130000.0
 AZAD,Q,income,Basic EPS,2025-06-30,4.56
+AZAD,Q,income,Basic EPS,2025-09-30,5.05
 AZAD,Q,income,Basic EPS,2025-12-31,5.34
 AZAD,Q,income,Basic EPS,2026-03-31,5.57
 AZAD,Q,income,Basic EPS,2026-06-30,5.53
 AZAD,Q,income,Basic EPS,2026-09-30,4.79
 AZAD,Q,income,Diluted EPS,2025-06-30,4.56
+AZAD,Q,income,Diluted EPS,2025-09-30,5.05
 AZAD,Q,income,Diluted EPS,2025-12-31,5.34
 AZAD,Q,income,Diluted EPS,2026-03-31,5.57
 AZAD,Q,income,Diluted EPS,2026-06-30,5.53
@@ -112,6 +114,7 @@ AZAD,Q,income,Pretax Income,2026-03-31,512350000.0
 AZAD,Q,income,Pretax Income,2026-06-30,389650000.0
 AZAD,Q,income,Pretax Income,2026-09-30,414920000.0
 AZAD,Q,income,Total Revenue,2025-06-30,1370920000.0
+AZAD,Q,income,Total Revenue,2025-09-30,1456250000.0
 AZAD,Q,income,Total Revenue,2025-12-31,1587190000.0
 AZAD,Q,income,Total Revenue,2026-03-31,1615390000.0
 AZAD,Q,income,Total Revenue,2026-06-30,1725990000.0

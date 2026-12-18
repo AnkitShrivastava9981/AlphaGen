@@ -27,8 +27,10 @@ GROWW,A,income,Net Income Common Stockholders,2026-03-31,20830000000.0
 GROWW,A,income,Operating Income,2025-03-31,21036680000.0
 GROWW,A,income,Operating Income,2026-03-31,24647130000.0
 GROWW,A,income,Pretax Income,2026-03-31,28214110000.0
-GROWW,A,income,Total Revenue,2025-03-31,35817370000.0
-GROWW,A,income,Total Revenue,2026-03-31,42703780000.0
+GROWW,A,income,Total Revenue,2023-03-31,11415260000.0
+GROWW,A,income,Total Revenue,2024-03-31,26092810000.0
+GROWW,A,income,Total Revenue,2025-03-31,39017230000.0
+GROWW,A,income,Total Revenue,2026-03-31,46445790000.0
 GROWW,Q,income,Basic EPS,2025-09-30,0.763477
 GROWW,Q,income,Basic EPS,2025-12-31,0.89
 GROWW,Q,income,Basic EPS,2026-03-31,1.11

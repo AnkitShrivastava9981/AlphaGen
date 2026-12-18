@@ -67,10 +67,10 @@ HCC,A,income,Pretax Income,2023-03-31,-1191500000.0
 HCC,A,income,Pretax Income,2024-03-31,7776300000.0
 HCC,A,income,Pretax Income,2025-03-31,5231600000.0
 HCC,A,income,Pretax Income,2026-03-31,2229700000.0
-HCC,A,income,Total Revenue,2023-03-31,77150800000.0
-HCC,A,income,Total Revenue,2024-03-31,66282100000.0
-HCC,A,income,Total Revenue,2025-03-31,54051300000.0
-HCC,A,income,Total Revenue,2026-03-31,36635600000.0
+HCC,A,income,Total Revenue,2023-03-31,82698600000.0
+HCC,A,income,Total Revenue,2024-03-31,70067800000.0
+HCC,A,income,Total Revenue,2025-03-31,56033700000.0
+HCC,A,income,Total Revenue,2026-03-31,39695900000.0
 HCC,Q,income,Basic EPS,2025-06-30,0.25
 HCC,Q,income,Basic EPS,2025-09-30,0.23
 HCC,Q,income,Basic EPS,2025-12-31,0.04
@@ -121,6 +121,7 @@ HCC,Q,income,Pretax Income,2026-06-30,744000000.0
 HCC,Q,income,Pretax Income,2026-09-30,352400000.0
 HCC,Q,income,Total Revenue,2025-03-31,13737000000.0
 HCC,Q,income,Total Revenue,2025-06-30,10913300000.0
+HCC,Q,income,Total Revenue,2025-09-30,9607400000.0
 HCC,Q,income,Total Revenue,2025-12-31,9253200000.0
 HCC,Q,income,Total Revenue,2026-03-31,9922000000.0
 HCC,Q,income,Total Revenue,2026-06-30,9934200000.0

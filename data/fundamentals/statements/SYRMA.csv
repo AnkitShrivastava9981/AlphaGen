@@ -35,11 +35,11 @@ SYRMA,A,cashflow,Operating Cash Flow,2023-03-31,-702760000.0
 SYRMA,A,cashflow,Operating Cash Flow,2024-03-31,-1091310000.0
 SYRMA,A,cashflow,Operating Cash Flow,2025-03-31,1764630000.0
 SYRMA,A,cashflow,Operating Cash Flow,2026-03-31,2895650000.0
-SYRMA,A,income,Basic EPS,2023-03-31,6.749715
+SYRMA,A,income,Basic EPS,2023-03-31,7.902808
 SYRMA,A,income,Basic EPS,2024-03-31,6.06
 SYRMA,A,income,Basic EPS,2025-03-31,9.55
 SYRMA,A,income,Basic EPS,2026-03-31,16.94
-SYRMA,A,income,Diluted EPS,2023-03-31,6.749715
+SYRMA,A,income,Diluted EPS,2023-03-31,7.794338
 SYRMA,A,income,Diluted EPS,2024-03-31,6.02
 SYRMA,A,income,Diluted EPS,2025-03-31,9.52
 SYRMA,A,income,Diluted EPS,2026-03-31,16.92
@@ -67,10 +67,10 @@ SYRMA,A,income,Pretax Income,2023-03-31,1787310000.0
 SYRMA,A,income,Pretax Income,2024-03-31,1664410000.0
 SYRMA,A,income,Pretax Income,2025-03-31,2370750000.0
 SYRMA,A,income,Pretax Income,2026-03-31,4453760000.0
-SYRMA,A,income,Total Revenue,2023-03-31,20098240000.0
-SYRMA,A,income,Total Revenue,2024-03-31,31302650000.0
-SYRMA,A,income,Total Revenue,2025-03-31,37159890000.0
-SYRMA,A,income,Total Revenue,2026-03-31,47046570000.0
+SYRMA,A,income,Total Revenue,2023-03-31,20483880000.0
+SYRMA,A,income,Total Revenue,2024-03-31,31541170000.0
+SYRMA,A,income,Total Revenue,2025-03-31,37866910000.0
+SYRMA,A,income,Total Revenue,2026-03-31,48190590000.0
 SYRMA,Q,income,Basic EPS,2025-09-30,3.44
 SYRMA,Q,income,Basic EPS,2025-12-31,5.33
 SYRMA,Q,income,Basic EPS,2026-03-31,5.29

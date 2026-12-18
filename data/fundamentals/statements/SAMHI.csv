@@ -72,11 +72,13 @@ SAMHI,A,income,Total Revenue,2024-03-31,9573930000.0
 SAMHI,A,income,Total Revenue,2025-03-31,11205360000.0
 SAMHI,A,income,Total Revenue,2026-03-31,12477960000.0
 SAMHI,Q,income,Basic EPS,2025-06-30,0.87
+SAMHI,Q,income,Basic EPS,2025-09-30,4.51
 SAMHI,Q,income,Basic EPS,2025-12-31,2.18
 SAMHI,Q,income,Basic EPS,2026-03-31,18.04
 SAMHI,Q,income,Basic EPS,2026-06-30,1.12
 SAMHI,Q,income,Basic EPS,2026-09-30,1.85
 SAMHI,Q,income,Diluted EPS,2025-06-30,0.86
+SAMHI,Q,income,Diluted EPS,2025-09-30,4.47
 SAMHI,Q,income,Diluted EPS,2025-12-31,2.15
 SAMHI,Q,income,Diluted EPS,2026-03-31,17.94
 SAMHI,Q,income,Diluted EPS,2026-06-30,1.12
@@ -112,6 +114,7 @@ SAMHI,Q,income,Pretax Income,2026-03-31,692150000.0
 SAMHI,Q,income,Pretax Income,2026-06-30,327330000.0
 SAMHI,Q,income,Pretax Income,2026-09-30,573120000.0
 SAMHI,Q,income,Total Revenue,2025-06-30,2722110000.0
+SAMHI,Q,income,Total Revenue,2025-09-30,2929740000.0
 SAMHI,Q,income,Total Revenue,2025-12-31,3377510000.0
 SAMHI,Q,income,Total Revenue,2026-03-31,3448600000.0
 SAMHI,Q,income,Total Revenue,2026-06-30,3052060000.0

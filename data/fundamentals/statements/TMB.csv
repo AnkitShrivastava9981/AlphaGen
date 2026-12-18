@@ -60,11 +60,13 @@ TMB,A,income,Total Revenue,2024-03-31,27956364000.0
 TMB,A,income,Total Revenue,2025-03-31,31508856000.0
 TMB,A,income,Total Revenue,2026-03-31,34039393000.0
 TMB,Q,income,Basic EPS,2025-06-30,19.25
+TMB,Q,income,Basic EPS,2025-09-30,20.05
 TMB,Q,income,Basic EPS,2025-12-31,21.57
 TMB,Q,income,Basic EPS,2026-03-31,23.6
 TMB,Q,income,Basic EPS,2026-06-30,25.99
 TMB,Q,income,Basic EPS,2026-09-30,28.49
 TMB,Q,income,Diluted EPS,2025-06-30,19.25
+TMB,Q,income,Diluted EPS,2025-09-30,20.05
 TMB,Q,income,Diluted EPS,2025-12-31,21.57
 TMB,Q,income,Diluted EPS,2026-03-31,23.6
 TMB,Q,income,Diluted EPS,2026-06-30,25.99
