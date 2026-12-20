@@ -1,6 +1,6 @@
 # Data collection status
 
-Last run: Sat 19 Dec 2026, 05:55 IST
+Last run: Sun 20 Dec 2026, 05:30 IST
 
 | Step | Result | Rows | Note |
 |---|---|---|---|
