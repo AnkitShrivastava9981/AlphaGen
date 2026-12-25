@@ -1,26 +1,26 @@
 {
-  "started_ist": "2026-12-24T06:44:49+05:30",
-  "finished_ist": "2026-12-24T06:57:22+05:30",
+  "started_ist": "2026-12-25T06:38:52+05:30",
+  "finished_ist": "2026-12-25T06:52:13+05:30",
   "steps": {
     "index_pe_history": {
-      "ok": false,
-      "rows": 0,
-      "note": "RuntimeError: no index P/E data downloaded"
+      "ok": true,
+      "rows": 52,
+      "note": "26/49 indices ok; missing: NIFTY SMALLCAP 250, NIFTY MICROCAP 250, NIFTY PRIVATE BANK, NIFTY FINANCIAL SERVICES, NIFTY FINANCIAL SERVICES EX-BANK, NIFTY CAPITAL MARKETS, NIFTY MIDSMALL FINANCIAL SERVICES, NIFTY HEALTHCARE INDEX"
     },
     "index_archive": {
       "ok": true,
-      "rows": 0,
-      "note": "0 new days, 0 days left, 98 holidays/missing"
+      "rows": 338,
+      "note": "2 new days, 0 days left, 97 holidays/missing"
     },
     "classification": {
       "ok": true,
       "rows": 750,
-      "note": "NSE quote API blocked (https://www.nseindia.com/api/NextApi/apiClient/GetQuoteApi?functionName=getSymbo); used Yahoo industry for 750"
+      "note": "NSE quote API blocked (https://www.nseindia.com/api/quote-equity?symbol=AEGISLOG -> HTTP 403 [curl_cffi); used Yahoo industry for 750"
     },
     "shareholding": {
-      "ok": false,
+      "ok": true,
       "rows": 0,
-      "note": "RuntimeError: shareholding API failing: https://www.nseindia.com/api/corporate-share-holdings-master?index=equities&symbol=ABB -> HTTP 403 [curl_cffi]"
+      "note": "0 new filings parsed, 0 errors"
     },
     "results_history": {
       "ok": true,
