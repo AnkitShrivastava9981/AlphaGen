@@ -13,11 +13,11 @@ CRAMC,A,cashflow,Free Cash Flow,2025-03-31,1545771000.0
 CRAMC,A,cashflow,Free Cash Flow,2026-03-31,1662053000.0
 CRAMC,A,cashflow,Operating Cash Flow,2025-03-31,1593794000.0
 CRAMC,A,cashflow,Operating Cash Flow,2026-03-31,1722812000.0
-CRAMC,A,income,Basic EPS,2023-03-31,3.96159
+CRAMC,A,income,Basic EPS,2023-03-31,3.961539
 CRAMC,A,income,Basic EPS,2024-03-31,7.571806
 CRAMC,A,income,Basic EPS,2025-03-31,9.563076
 CRAMC,A,income,Basic EPS,2026-03-31,10.22
-CRAMC,A,income,Diluted EPS,2023-03-31,3.96159
+CRAMC,A,income,Diluted EPS,2023-03-31,3.961539
 CRAMC,A,income,Diluted EPS,2024-03-31,7.571806
 CRAMC,A,income,Diluted EPS,2025-03-31,9.563076
 CRAMC,A,income,Diluted EPS,2026-03-31,10.22
@@ -33,7 +33,7 @@ CRAMC,A,income,Operating Income,2025-03-31,2199058000.0
 CRAMC,A,income,Operating Income,2026-03-31,2468719000.0
 CRAMC,A,income,Pretax Income,2025-03-31,2576429000.0
 CRAMC,A,income,Pretax Income,2026-03-31,2746269000.0
-CRAMC,A,income,Total Revenue,2023-03-31,2045950000.0
+CRAMC,A,income,Total Revenue,2023-03-31,2045949000.0
 CRAMC,A,income,Total Revenue,2024-03-31,3180900000.0
 CRAMC,A,income,Total Revenue,2025-03-31,3645451000.0
 CRAMC,A,income,Total Revenue,2026-03-31,4249450000.0
