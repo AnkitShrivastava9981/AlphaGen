@@ -326,6 +326,7 @@ DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,INE501A01019
 DEEPAKNTR,Deepak Nitrite Ltd.,Chemicals,INE288B01029,small,False,DEEPAKNTR.NS
 DELHIVERY,Delhivery Ltd.,Services,INE148O01028,small,False,DELHIVERY.NS
 DEVYANI,Devyani International Ltd.,Consumer Services,INE872J01023,small,False,DEVYANI.NS
+DHOOTTRANS,Dhoot Transmission Ltd.,Automobile and Auto Components,INE01NH01023,small,False,DHOOTTRANS.NS
 DOMS,DOMS Industries Ltd.,Fast Moving Consumer Goods,INE321T01012,small,False,DOMS.NS
 ECLERX,eClerx Services Ltd.,Services,INE738I01010,small,False,ECLERX.NS
 EIDPARRY,E.I.D. Parry (India) Ltd.,Fast Moving Consumer Goods,INE126A01031,small,False,EIDPARRY.NS
@@ -354,7 +355,6 @@ GRAPHITE,Graphite India Ltd.,Capital Goods,INE371A01025,small,False,GRAPHITE.NS
 GRAVITA,Gravita India Ltd.,Metals & Mining,INE024L01027,small,False,GRAVITA.NS
 GRSE,Garden Reach Shipbuilders & Engineers Ltd.,Capital Goods,INE382Z01011,small,False,GRSE.NS
 HBLENGINE,HBL Engineering Ltd.,Capital Goods,INE292B01021,small,False,HBLENGINE.NS
-HEGAM,HEG Advanced Materials Ltd.,Capital Goods,INE545A01024,small,False,HEGAM.NS
 HFCL,HFCL Ltd.,Telecommunication,INE548A01028,small,False,HFCL.NS
 HOMEFIRST,Home First Finance Company India Ltd.,Financial Services,INE481N01025,small,True,HOMEFIRST.NS
 HONASA,Honasa Consumer Ltd.,Fast Moving Consumer Goods,INE0J5401028,small,False,HONASA.NS
@@ -587,7 +587,6 @@ IFBIND,IFB Industries Ltd.,Consumer Durables,INE559A01017,micro,False,IFBIND.NS
 IIFLCAPS,IIFL Capital Services Ltd.,Financial Services,INE489L01022,micro,True,IIFLCAPS.NS
 IMFA,Indian Metals & Ferro Alloys Ltd.,Metals & Mining,INE919H01018,micro,False,IMFA.NS
 INDGN,Indegene Ltd.,Healthcare,INE065X01017,micro,False,INDGN.NS
-INDIAGLYCO,India Glycols Ltd.,Fast Moving Consumer Goods,INE560A01023,micro,False,INDIAGLYCO.NS
 INDIGOPNTS,Indigo Paints Ltd.,Consumer Durables,INE09VQ01012,micro,False,INDIGOPNTS.NS
 IONEXCHANG,Ion Exchange (India) Ltd.,Utilities,INE570A01022,micro,False,IONEXCHANG.NS
 IXIGO,Le Travenues Technology Ltd.,Consumer Services,INE0HV901016,micro,False,IXIGO.NS
@@ -628,6 +627,7 @@ MBAPL,Madhya Bharat Agro Products Ltd.,Chemicals,INE900L01028,micro,False,MBAPL.
 MEDPLUS,Medplus Health Services Ltd.,Consumer Services,INE804L01022,micro,False,MEDPLUS.NS
 METROPOLIS,Metropolis Healthcare Ltd.,Healthcare,INE112L01020,micro,False,METROPOLIS.NS
 MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,INE099Z01011,micro,False,MIDHANI.NS
+MILKYMIST,Milky Mist Dairy Food Ltd.,Fast Moving Consumer Goods,INE00IT01020,micro,False,MILKYMIST.NS
 MOIL,MOIL Ltd.,Metals & Mining,INE490G01020,micro,False,MOIL.NS
 MSTCLTD,MSTC Ltd.,Services,INE255X01014,micro,False,MSTCLTD.NS
 NAZARA,Nazara Technologies Ltd.,Media Entertainment & Publication,INE418L01047,micro,False,NAZARA.NS
